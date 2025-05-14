@@ -1,4 +1,4 @@
-# Lsolns
+# Leetcode solutions
 
 
 <!---LeetCode Topics Start-->
