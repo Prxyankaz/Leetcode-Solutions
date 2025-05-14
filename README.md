@@ -1,3 +1,2 @@
-# LeetCode-solutions
+# Lsolns
 
-problems solved
