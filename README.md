@@ -10,6 +10,7 @@
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 ## Backtracking
 |  |
@@ -38,4 +39,5 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
