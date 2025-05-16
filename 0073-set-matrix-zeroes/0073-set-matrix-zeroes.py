@@ -5,13 +5,13 @@ class Solution(object):
         :rtype: None Do not return anything, modify matrix in-place instead.
         """
       
-        row=[]
-        col=[]
+        row=set()
+        col=set()
         for i in range(len(matrix)):
             for j in range(len(matrix[i])):
                 if matrix[i][j]==0:
-                    row.append(i)
-                    col.append(j)
+                    row.add(i)
+                    col.add(j)
         print(row)
         print(col)
         for i in range(len(matrix)):
