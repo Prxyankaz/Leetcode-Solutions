@@ -74,5 +74,10 @@
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Prxyankaz/LSolns/tree/master/0024-swap-nodes-in-pairs) |
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Prxyankaz/LSolns/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
