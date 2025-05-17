@@ -8,8 +8,10 @@ class Solution(object):
         return summ
 
     def isHappy(self, n):
-        seen = set()
-        while n != 1 and n not in seen:
-            seen.add(n)
-            n = self.nextt(n)
-        return n == 1
+        slow=n
+        fast=self.nextt(n)
+        
+        while fast != 1 and slow!=fast:
+            slow=self.nextt(slow)
+            fast=self.nextt(self.nextt(fast))
+        return fast == 1
