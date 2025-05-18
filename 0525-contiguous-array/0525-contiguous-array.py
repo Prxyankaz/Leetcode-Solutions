@@ -14,10 +14,12 @@ class Solution(object):
             if nums[i]==0:
                 zeroes+=1
             diff=ones-zeroes
-            if diff==0:
-                count=max(count,i+1)
+           
             if diff not in mpp:
                 mpp[diff]=i
-            count=max(count,i-mpp[diff])
+            if ones==zeroes:
+                count=ones+zeroes
+            else:
+                count=max(count,i-mpp[diff])
 
         return count
