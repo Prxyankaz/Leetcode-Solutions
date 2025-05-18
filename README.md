@@ -15,6 +15,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
+| [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 ## Backtracking
@@ -30,6 +31,7 @@
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
+| [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 ## String
@@ -85,5 +87,6 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
