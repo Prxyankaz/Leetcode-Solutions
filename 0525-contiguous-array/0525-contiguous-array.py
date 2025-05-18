@@ -15,7 +15,7 @@ class Solution(object):
                 zeroes+=1
             diff=ones-zeroes
             if diff==0:
-                count=max(count,len(nums[:i])+1)
+                count=max(count,i+1)
             if diff not in mpp:
                 mpp[diff]=i
             count=max(count,i-mpp[diff])
