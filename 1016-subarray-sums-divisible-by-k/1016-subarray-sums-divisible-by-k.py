@@ -5,20 +5,19 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        mpp = {0: 1}
-        prefix = 0
-        count = 0
-
+        mpp={0:1}
+        prefix=0
+        count=0
         for i in range(len(nums)):
-            prefix += nums[i]
-            print("Prefix sum:", prefix)
+            prefix+=nums[i]
+            print(prefix)
+            if prefix%k in mpp:
+                count+=mpp[prefix%k]
 
-            remainder = (prefix % k + k) % k  # handle negative remainders
-            print("Remainder:", remainder)
-
-            if remainder in mpp:
-                count += mpp[remainder]
-
-            mpp[remainder] = mpp.get(remainder, 0) + 1
-
+               
+            if prefix%k not in mpp:
+                mpp[prefix%k]=1
+            else:
+                mpp[prefix%k]+=1
+ 
         return count
