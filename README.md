@@ -18,6 +18,7 @@
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 ## Backtracking
 |  |
@@ -91,6 +92,7 @@
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
 ## Design
 |  |
 | ------- |
