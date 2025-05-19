@@ -18,5 +18,4 @@ class Solution(object):
            
             if prefix_ones-k in mpp:
                 count+=mpp[prefix_ones-k]
-        print(mpp)
         return count
