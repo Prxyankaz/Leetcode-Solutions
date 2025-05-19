@@ -13,6 +13,7 @@
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
+| [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
@@ -29,6 +30,7 @@
 | [0039-combination-sum](https://github.com/Prxyankaz/LSolns/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
+| [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 ## Math
 |  |
