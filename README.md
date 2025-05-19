@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Prxyankaz/LSolns/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Prxyankaz/LSolns/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
@@ -52,6 +53,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
@@ -70,6 +72,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Prxyankaz/LSolns/tree/master/0031-next-permutation) |
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
