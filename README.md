@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Prxyankaz/LSolns/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Prxyankaz/LSolns/tree/master/0039-combination-sum) |
@@ -72,6 +73,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Prxyankaz/LSolns/tree/master/0031-next-permutation) |
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
@@ -124,4 +126,8 @@
 | ------- |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
