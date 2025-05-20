@@ -13,14 +13,14 @@ class Solution(object):
                 if height[i]*(j-i) > maxx:
                     maxx=height[i]*(j-i)
                 i+=1
-            if height[i]>height[j]:
+            elif height[i]>height[j]:
                 if height[j]*(j-i) > maxx:
                     maxx=height[j]*(j-i) 
                 j-=1
-            if height[i]==height[j]:
+            elif height[i]==height[j]:
                 if height[j]*(j-i) > maxx:
                     maxx=height[j]*(j-i) 
                 i+=1
-                
+
         return maxx
                 
