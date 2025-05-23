@@ -16,6 +16,7 @@
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -57,6 +58,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
 |  |
@@ -77,6 +79,7 @@
 | [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Prxyankaz/LSolns/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
