@@ -6,11 +6,8 @@ class Solution(object):
         """
         p,q=edge[0]
         for i in range(1,len(edge)):
-            if edge[i][1]==p :
+            if edge[i][1]==p or  edge[i][0]==p:
                 return p
-            if edge[i][0]==p :
-                return p
-            if edge[i][1]==q  :
+            if edge[i][1]==q or edge[i][0]==q:
                 return q
-            if edge[i][0]==q:
-                return q
+            
