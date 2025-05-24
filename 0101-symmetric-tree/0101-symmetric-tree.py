@@ -13,12 +13,11 @@ class Solution(object):
         else:
             return self.symmetric(root.left,root.right)
     def symmetric(self,x,y):
-        if x==None and y==None:
+        if not x and not y:
             return True
-        elif x!=None and y!=None and x.val==y.val:
-            return self.symmetric(x.left,y.right) and self.symmetric(x.right,y.left)
-        """
-        :type root: TreeNode
-        :rtype: bool
-        """
+        if not x or not y:
+            return False
         
+
+        
+        return x.val==y.val and self.symmetric(x.left,y.right) and self.symmetric(x.right,y.left) 
