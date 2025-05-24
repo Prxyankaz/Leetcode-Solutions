@@ -11,6 +11,10 @@ class Solution(object):
        
         left=self.height(root.left)
         right=self.height(root.right)
+        if left==-1 or right==-1:
+            return -1
+        if abs(left-right)>1:
+            return -1
         return 1+max(left,right)
 
     def isBalanced(self, root):
@@ -19,14 +23,6 @@ class Solution(object):
         :rtype: bool
         """
 
-        if not root:
-            return True
-        left=self.height(root.left)
-        print(left)
-        right=self.height(root.right)
-        print(right)
-        if abs(left-right)>1:
+        if self.height(root) == -1:
             return False
-        
-        return self.isBalanced(root.left) and self.isBalanced(root.right)
-
+        return True
