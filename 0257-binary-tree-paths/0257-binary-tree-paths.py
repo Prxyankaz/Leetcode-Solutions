@@ -1,0 +1,29 @@
+# Definition for a binary tree node.
+# class TreeNode(object):
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution(object):
+  
+      
+    def binaryTreePaths(self, root):
+        """
+        :type root: Optional[TreeNode]
+        :rtype: List[str]
+        """
+        def dfs(node, path, res):
+            if not node:
+                return
+            # Add current node's value to path
+            path += str(node.val)
+            if not node.left and not node.right:  # it's a leaf
+                res.append(path)
+            else:
+                path += "->"  # extend path for children
+                dfs(node.left, path, res)
+                dfs(node.right, path, res)
+        
+        res = []
+        dfs(root, "", res)
+        return res
