@@ -6,24 +6,7 @@
 #         self.right = None
 
 class Solution(object):
-    def findpath(self,root,p,path):
-        if not root:
-            return False
-        path.append(root)
-        if root.val==p.val:
-            return True
-        if self.findpath(root.left,p,path):
-            return True
-        if self.findpath(root.right,p,path):
-            return True
-        path.pop()
-        return False
-        
-        
-
-
-
-
+    
     def lowestCommonAncestor(self, root, p, q):
         """
         :type root: TreeNode
@@ -31,14 +14,19 @@ class Solution(object):
         :type q: TreeNode
         :rtype: TreeNode
         """
-        p1=[]
-        self.findpath(root,p,p1)
-        p2=[]
-        self.findpath(root,q,p2)
-
+       
+        if not root:
+            return None
+        if root == p or root == q:
+            return root
         
-        i = 0
-        while i < len(p1) and i < len(p2) and p1[i] == p2[i]:
-            i += 1
-
-        return p1[i - 1]
+        left=self.lowestCommonAncestor(root.left,p,q)
+        right=self.lowestCommonAncestor(root.right,p,q)
+        if left and right:
+            return root
+        if left:
+            return left
+        else:
+            return right
+        
+       
