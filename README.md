@@ -25,6 +25,7 @@
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
+| [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1016-subarray-sums-divisible-by-k](https://github.com/Prxyankaz/LSolns/tree/master/1016-subarray-sums-divisible-by-k) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
@@ -97,6 +98,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
+| [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
