@@ -1,25 +1,30 @@
 class Solution(object):
-    def search(self, n, target):
+    def search(self, nums, target):
         """
         :type nums: List[int]
         :type target: int
         :rtype: int
         """
-        nums=sorted(n)
         start=0
         end=len(nums)-1
-
         while start<=end:
             mid=(start+end)//2
-            if nums[mid]>target:
-                end=mid-1
-            elif nums[mid]<target:
-                start=mid+1
-            else:
-                return n.index(target)
-        return -1
-                
+            if nums[start]<=nums[mid]:
+                #left half sorted part
+                if nums[mid]>=target>=nums[start]:
+                    end=mid-1
+                else:
+                    start=mid+1
+            elif nums[end]>=nums[mid]:
+                #right halfsorted part
+                if nums[mid]<=target<=nums[end]:
+                    start=mid+1
+                else:
+                    end=mid-1
+            
+            if nums[mid]==target:
+                return mid
+        return -1   
 
             
-
 
