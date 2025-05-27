@@ -5,12 +5,4 @@ class Solution(object):
         :type m: int
         :rtype: int
         """
-        num1=0
-        num2=0
-
-        for i in range(1,n+1):
-            if i%m==0:
-                num2+=i
-            else:
-                num1+=i
-        return num1-num2
+        return n*(n+1)//2-m*(n//m)*(n//m+1)
