@@ -4,14 +4,16 @@ class Solution(object):
         :type strs: List[str]
         :rtype: str
         """
-        
+        '''
         res=""
         k=strs[0]
         for i in range(len(k)):
             for j in range(1,len(strs)):
                 if i >= len(strs[j]) or k[i]!=strs[j][i]:
                     return res
-fjnkjd        return res
+            res+=k[i]
+        return res
+       
         '''        
         minn=strs[0]
         res=""
@@ -28,4 +30,4 @@ fjnkjd        return res
             
             res+=minn[i]
         return res
-        '''
+        
