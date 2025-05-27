@@ -116,6 +116,7 @@
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
+| [3172-divisible-and-non-divisible-sums-difference](https://github.com/Prxyankaz/LSolns/tree/master/3172-divisible-and-non-divisible-sums-difference) |
 ## Linked List
 |  |
 | ------- |
