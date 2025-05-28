@@ -1,20 +1,16 @@
 class Solution(object):
-
-    def helper(self,nums,a,index,result):
-        if index>=len(nums):
-            result.append(list(a))
-            return
-
-        a.append(nums[index])
-        self.helper(nums,a,index+1,result)
-        a.pop()
-        self.helper(nums,a,index+1,result)
-
     def subsets(self, nums):
         """
         :type nums: List[int]
         :rtype: List[List[int]]
         """
+        numrange=1<<len(nums)
+        print(numrange)
         result=[]
-        self.helper(nums,[],0,result)
+        for i in range(numrange):
+            l=[]
+            for j in range(len(nums)):
+                if i& 1<<j ==0:
+                    l.append(nums[j])
+            result.append(l)
         return result
