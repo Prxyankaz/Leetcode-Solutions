@@ -59,6 +59,7 @@
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
