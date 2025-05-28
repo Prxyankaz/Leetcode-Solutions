@@ -19,6 +19,7 @@
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Prxyankaz/LSolns/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
@@ -40,6 +41,7 @@
 | [0039-combination-sum](https://github.com/Prxyankaz/LSolns/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 ## Hash Table
@@ -110,6 +112,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 ## Math
