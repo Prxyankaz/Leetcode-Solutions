@@ -10,7 +10,7 @@ class Solution(object):
         for i in range(numrange):
             l=[]
             for j in range(len(nums)):
-                if (i& (1<<j)) !=0:
+                if (i& (1<<j)):
                     l.append(nums[j])
             result.append(l)
         return result
