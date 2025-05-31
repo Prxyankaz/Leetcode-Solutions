@@ -23,6 +23,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Prxyankaz/LSolns/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/Prxyankaz/LSolns/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
@@ -116,6 +117,7 @@
 | ------- |
 | [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/Prxyankaz/LSolns/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 ## Math
