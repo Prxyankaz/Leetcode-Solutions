@@ -22,6 +22,10 @@ class Solution(object):
             ans+=1<<count #2^conut
             n=n-(d<<count)#d*2^count
 
+        if (ans>=1<<31 and sign==True):
+            return 1<<31
+        if (ans>=1<<31 and sign==False):
+            return -(1<<31)   
         if not sign:
             return -ans
         return ans
