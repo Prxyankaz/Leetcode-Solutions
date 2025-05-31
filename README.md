@@ -116,12 +116,14 @@
 | ------- |
 | [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
+| [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 ## Math
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Prxyankaz/LSolns/tree/master/0007-reverse-integer) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 | [3172-divisible-and-non-divisible-sums-difference](https://github.com/Prxyankaz/LSolns/tree/master/3172-divisible-and-non-divisible-sums-difference) |
@@ -134,6 +136,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Prxyankaz/LSolns/tree/master/0024-swap-nodes-in-pairs) |
+| [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 ## Prefix Sum
 |  |
 | ------- |
