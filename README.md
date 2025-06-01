@@ -34,6 +34,7 @@
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1016-subarray-sums-divisible-by-k](https://github.com/Prxyankaz/LSolns/tree/master/1016-subarray-sums-divisible-by-k) |
+| [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
@@ -89,6 +90,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
+| [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 ## Two Pointers
 |  |
 | ------- |
@@ -186,6 +188,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
+| [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
