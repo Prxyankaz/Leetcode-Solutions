@@ -4,7 +4,17 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        res=nums[0]
-        for i in range(1,len(nums)):
-            res^=nums[i]
-        return res
+        if len(nums)==1:
+            return nums[0]
+        low=0
+        mid=low+1
+        high=len(nums)-1
+        while low<=high:
+            if nums[low]!=nums[mid]:
+                return nums[low]
+            low+=2
+            mid+=2
+            if nums[high]==nums[high-1]:
+                high-=2
+            else:
+                return nums[high]
