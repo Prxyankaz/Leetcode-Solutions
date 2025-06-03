@@ -31,6 +31,7 @@
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prxyankaz/LSolns/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
@@ -90,10 +91,12 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
+| [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 ## Matrix
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
+| [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 ## Two Pointers
@@ -196,6 +199,7 @@
 | [0101-symmetric-tree](https://github.com/Prxyankaz/LSolns/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
