@@ -35,6 +35,7 @@
 | [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
+| [0907-koko-eating-bananas](https://github.com/Prxyankaz/LSolns/tree/master/0907-koko-eating-bananas) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1016-subarray-sums-divisible-by-k](https://github.com/Prxyankaz/LSolns/tree/master/1016-subarray-sums-divisible-by-k) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
@@ -121,6 +122,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Prxyankaz/LSolns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
+| [0907-koko-eating-bananas](https://github.com/Prxyankaz/LSolns/tree/master/0907-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
