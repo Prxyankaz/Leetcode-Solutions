@@ -13,10 +13,8 @@ class Solution(object):
             mid=(low+high)//2
             hour=0
             for j in range(len(piles)):
-                if piles[j] < mid:
-                    hour+=1
-                else:
-                    hour+=math.ceil(piles[j] / float(mid)) 
+                
+                hour+=math.ceil(piles[j] / float(mid)) 
         
             if hour<=h:
                 result=mid
