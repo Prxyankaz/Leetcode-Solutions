@@ -55,6 +55,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Prxyankaz/LSolns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
@@ -69,6 +70,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Prxyankaz/LSolns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
@@ -175,6 +177,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Prxyankaz/LSolns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 ## Greedy
