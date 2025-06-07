@@ -4,21 +4,27 @@ class Solution(object):
         :type graph: List[List[int]]
         :rtype: bool
         """
+
+        from collections import deque
         colourArray = [-1] * len(graph)
 
-        def dfs(i, c):
-         
-            colourArray[i] = c
-            for j in graph[i]:
-                if colourArray[j]==-1:
-                    if dfs(j, 1 - c)==False:
+        def bfs(i,c):
+            q=deque([(i,c)])
+            while q:
+                node,colour=q.popleft()
+                colourArray[node]=colour
+                for j in range(len(graph[node])):
+                    if colourArray[graph[node][j]]==-1:
+                        q.append((graph[node][j],1-colour))
+                    elif colourArray[graph[node][j]]==colour:
                         return False
-                elif colourArray[j]==c:
-                    return False
             return True
+        
 
+        
         for i in range(len(graph)):
+            
             if colourArray[i] == -1:
-                if dfs(i, 0)==False:
+                if bfs(i, 0)==False:
                     return False
         return True
