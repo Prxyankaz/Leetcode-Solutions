@@ -210,6 +210,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0130-surrounded-regions](https://github.com/Prxyankaz/LSolns/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Prxyankaz/LSolns/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Prxyankaz/LSolns/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
@@ -235,6 +236,7 @@
 | [0110-balanced-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0110-balanced-binary-tree) |
 | [0130-surrounded-regions](https://github.com/Prxyankaz/LSolns/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Prxyankaz/LSolns/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Prxyankaz/LSolns/tree/master/0207-course-schedule) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0543-diameter-of-binary-tree) |
@@ -246,6 +248,7 @@
 ## Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Prxyankaz/LSolns/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0801-is-graph-bipartite](https://github.com/Prxyankaz/LSolns/tree/master/0801-is-graph-bipartite) |
 | [1916-find-center-of-star-graph](https://github.com/Prxyankaz/LSolns/tree/master/1916-find-center-of-star-graph) |
@@ -283,4 +286,8 @@
 |  |
 | ------- |
 | [0812-rotate-string](https://github.com/Prxyankaz/LSolns/tree/master/0812-rotate-string) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Prxyankaz/LSolns/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
