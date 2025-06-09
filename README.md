@@ -29,6 +29,7 @@
 | [0162-find-peak-element](https://github.com/Prxyankaz/LSolns/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/Prxyankaz/LSolns/tree/master/0200-number-of-islands) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
@@ -86,11 +87,13 @@
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -298,4 +301,12 @@
 | [0207-course-schedule](https://github.com/Prxyankaz/LSolns/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Prxyankaz/LSolns/tree/master/0210-course-schedule-ii) |
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
