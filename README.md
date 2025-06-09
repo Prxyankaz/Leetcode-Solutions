@@ -80,6 +80,7 @@
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0812-rotate-string](https://github.com/Prxyankaz/LSolns/tree/master/0812-rotate-string) |
+| [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Sorting
 |  |
@@ -309,4 +310,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
+## Stack
+|  |
+| ------- |
+| [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
