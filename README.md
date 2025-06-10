@@ -160,6 +160,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Prxyankaz/LSolns/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/Prxyankaz/LSolns/tree/master/0029-divide-two-integers) |
+| [0050-powx-n](https://github.com/Prxyankaz/LSolns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
@@ -175,6 +176,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Prxyankaz/LSolns/tree/master/0024-swap-nodes-in-pairs) |
+| [0050-powx-n](https://github.com/Prxyankaz/LSolns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 ## Prefix Sum
