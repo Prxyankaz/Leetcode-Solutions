@@ -32,6 +32,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prxyankaz/LSolns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
@@ -64,6 +65,7 @@
 | [0141-linked-list-cycle](https://github.com/Prxyankaz/LSolns/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Prxyankaz/LSolns/tree/master/0560-subarray-sum-equals-k) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
@@ -91,11 +93,13 @@
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -282,6 +286,7 @@
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Trie
 |  |
@@ -309,12 +314,18 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 ## Stack
 |  |
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
