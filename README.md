@@ -73,6 +73,7 @@
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
+| [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Prxyankaz/LSolns/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 ## String
 |  |
 | ------- |
@@ -85,6 +86,7 @@
 | [0812-rotate-string](https://github.com/Prxyankaz/LSolns/tree/master/0812-rotate-string) |
 | [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Prxyankaz/LSolns/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 ## Sorting
 |  |
 | ------- |
@@ -290,6 +292,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Prxyankaz/LSolns/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 ## Trie
 |  |
 | ------- |
