@@ -5,15 +5,13 @@ class Solution(object):
         :type k: int
         :rtype: List[int]
         """
-        mpp={}
-        for i in range(len(nums)):
-            if nums[i] in mpp:
-                mpp[nums[i]]+=1
-            else:
-                mpp[nums[i]]=1
-        result=[]
-        for i in range(k):
-            mostfreq=max(mpp,key=mpp.get)
-            result.append(mostfreq)
-            del mpp[mostfreq]
-        return result
+        from collections import Counter
+        import heapq
+        mpp=Counter(nums)
+        min_heap=[]
+        for num,freq in mpp.items():
+            heapq.heappush(min_heap,(freq,num))#push freq first so that heap tree will be built on frequency
+            if len(min_heap)>k:
+                heapq.heappop(min_heap)
+        return [num for freq,num in min_heap]
+    
