@@ -111,6 +111,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Prxyankaz/LSolns/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 ## Matrix
@@ -168,6 +169,7 @@
 | [0029-divide-two-integers](https://github.com/Prxyankaz/LSolns/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/Prxyankaz/LSolns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
@@ -338,4 +340,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
