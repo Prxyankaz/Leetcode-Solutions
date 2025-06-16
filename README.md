@@ -225,6 +225,7 @@
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -254,6 +255,7 @@
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -346,4 +348,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
