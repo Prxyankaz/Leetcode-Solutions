@@ -1,29 +1,23 @@
-from collections import deque
-
-class Solution(object):
-    def widthOfBinaryTree(self, root):
-        if not root:
-            return 0
-
-        max_width = 0
-        q = deque([(root, 0)])  # Store (node, index)
-
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def widthOfBinaryTree(self, root: Optional[TreeNode]) -> int:
+        q=deque([(root,0)])
+        maxWidth=0
         while q:
-            level_length = len(q)
-            _, level_head_index = q[0]  # First index in the level
 
-            for _ in range(level_length):
-                node, index = q.popleft()
-                # Normalize index to avoid overflow
-                index -= level_head_index
-
+            level_Len=len(q)
+            _,minlen_ofLevel=q[0]
+            for i in range(level_Len):
+                node,index=q.popleft()
+                index-=minlen_ofLevel
                 if node.left:
                     q.append((node.left, 2 * index))
                 if node.right:
                     q.append((node.right, 2 * index + 1))
-
-          
-            current_width = index + 1  # Because index was last node's normalized index
-            max_width = max(max_width, current_width)
-
-        return max_width
+            maxWidth=max(maxWidth,index+1)
+        return maxWidth
