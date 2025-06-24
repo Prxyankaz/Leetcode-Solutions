@@ -1,34 +1,32 @@
-class Solution(object):
-    def searchRange(self, nums, target):
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: List[int]
-        """
-        def findfirst():
-            start,end=0,len(nums)-1
-            first=-1
-            while start<=end:
-                mid=(start+end)//2
+class Solution:
+    def searchRange(self, nums: List[int], target: int) -> List[int]:
+        def firstIndex(nums,target):
+            low=0
+            high=len(nums)-1
+            fst=-1
+            while low<=high:
+                mid=(low+high)//2
                 if nums[mid]<target:
-                    start=mid+1
+                    low=mid+1
                 else:
-                    end=mid-1
+                    high=mid-1
                 if nums[mid]==target:
-                    first=mid
-            return first
-
-        def findlast():
-            start,end=0,len(nums)-1
-            last=-1
-            while start<=end:
-                mid=(start+end)//2
+                    fst=mid
+            return fst
+        def lastIndex(nums,target):
+            low=0
+            high=len(nums)-1
+            lst=-1
+            while low<=high:
+                mid=(low+high)//2
                 if nums[mid]>target:
-                    end=mid-1
+                   high=mid-1
                 else:
-                    start=mid+1
+                    low=mid+1
                 if nums[mid]==target:
-                    last=mid
-            return last
-            
-        return [findfirst(),findlast()]
+                    lst=mid
+            return lst
+
+        first=firstIndex(nums,target)
+        last=lastIndex(nums,target)
+        return [first,last]
