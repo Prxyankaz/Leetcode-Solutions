@@ -88,6 +88,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Prxyankaz/LSolns/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0812-rotate-string](https://github.com/Prxyankaz/LSolns/tree/master/0812-rotate-string) |
@@ -355,6 +356,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
 ## Bucket Sort
 |  |
