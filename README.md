@@ -121,6 +121,7 @@
 | [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 ## Matrix
 |  |
 | ------- |
@@ -252,6 +253,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [0801-is-graph-bipartite](https://github.com/Prxyankaz/LSolns/tree/master/0801-is-graph-bipartite) |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
@@ -288,6 +290,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [0801-is-graph-bipartite](https://github.com/Prxyankaz/LSolns/tree/master/0801-is-graph-bipartite) |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
@@ -298,6 +301,7 @@
 | [0210-course-schedule-ii](https://github.com/Prxyankaz/LSolns/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0801-is-graph-bipartite](https://github.com/Prxyankaz/LSolns/tree/master/0801-is-graph-bipartite) |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
 | [1916-find-center-of-star-graph](https://github.com/Prxyankaz/LSolns/tree/master/1916-find-center-of-star-graph) |
 ## Database
@@ -348,6 +352,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 ## Quickselect
 |  |
 | ------- |
@@ -370,4 +375,8 @@
 |  |
 | ------- |
 | [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
+## Shortest Path
+|  |
+| ------- |
+| [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
