@@ -48,6 +48,7 @@
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 | [3194-find-words-containing-character](https://github.com/Prxyankaz/LSolns/tree/master/3194-find-words-containing-character) |
@@ -132,6 +133,7 @@
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Two Pointers
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
 | [0907-koko-eating-bananas](https://github.com/Prxyankaz/LSolns/tree/master/0907-koko-eating-bananas) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -258,6 +261,7 @@
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -294,6 +298,7 @@
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Graph
 |  |
 | ------- |
@@ -337,6 +342,7 @@
 | [0547-number-of-provinces](https://github.com/Prxyankaz/LSolns/tree/master/0547-number-of-provinces) |
 | [0801-is-graph-bipartite](https://github.com/Prxyankaz/LSolns/tree/master/0801-is-graph-bipartite) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## String Matching
 |  |
 | ------- |
@@ -353,6 +359,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
+| [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Quickselect
 |  |
 | ------- |
