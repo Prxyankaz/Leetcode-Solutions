@@ -20,6 +20,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Prxyankaz/LSolns/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -59,6 +60,7 @@
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Prxyankaz/LSolns/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 ## Hash Table
@@ -90,6 +92,7 @@
 | [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
+| [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0812-rotate-string](https://github.com/Prxyankaz/LSolns/tree/master/0812-rotate-string) |
@@ -127,6 +130,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Prxyankaz/LSolns/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Prxyankaz/LSolns/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
@@ -280,6 +284,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/Prxyankaz/LSolns/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0110-balanced-binary-tree) |
 | [0130-surrounded-regions](https://github.com/Prxyankaz/LSolns/tree/master/0130-surrounded-regions) |
