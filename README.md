@@ -128,6 +128,7 @@
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
+| [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
 ## Matrix
 |  |
 | ------- |
@@ -191,6 +192,7 @@
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
+| [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 | [3172-divisible-and-non-divisible-sums-difference](https://github.com/Prxyankaz/LSolns/tree/master/3172-divisible-and-non-divisible-sums-difference) |
 ## Linked List
@@ -206,6 +208,7 @@
 | [0050-powx-n](https://github.com/Prxyankaz/LSolns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
+| [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -394,4 +397,8 @@
 |  |
 | ------- |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
+## Memoization
+|  |
+| ------- |
+| [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
 <!---LeetCode Topics End-->
