@@ -17,6 +17,7 @@
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/Prxyankaz/LSolns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Prxyankaz/LSolns/tree/master/0078-subsets) |
@@ -128,6 +129,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Prxyankaz/LSolns/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Prxyankaz/LSolns/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -135,6 +137,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Prxyankaz/LSolns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Prxyankaz/LSolns/tree/master/0130-surrounded-regions) |
