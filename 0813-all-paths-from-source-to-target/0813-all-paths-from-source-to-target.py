@@ -2,8 +2,9 @@ class Solution:
     
     def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:
         res=[]
+        l=len(graph)-1
         def dfs(i,cur):
-            if i==len(graph)-1:
+            if i==l:
                 res.append(list(cur))
                 return 
             for j in graph[i]:
