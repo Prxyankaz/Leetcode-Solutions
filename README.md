@@ -15,6 +15,7 @@
 | [0039-combination-sum](https://github.com/Prxyankaz/LSolns/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Prxyankaz/LSolns/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prxyankaz/LSolns/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Prxyankaz/LSolns/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/Prxyankaz/LSolns/tree/master/0064-minimum-path-sum) |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prxyankaz/LSolns/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Prxyankaz/LSolns/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Prxyankaz/LSolns/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0128-longest-consecutive-sequence) |
@@ -97,6 +99,7 @@
 | [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
@@ -110,6 +113,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Prxyankaz/LSolns/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Prxyankaz/LSolns/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Prxyankaz/LSolns/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
