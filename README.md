@@ -53,6 +53,7 @@
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Prxyankaz/LSolns/tree/master/1370-count-number-of-nice-subarrays) |
 | [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
+| [1911-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Prxyankaz/LSolns/tree/master/1911-minimum-elements-to-add-to-form-a-given-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 | [3194-find-words-containing-character](https://github.com/Prxyankaz/LSolns/tree/master/3194-find-words-containing-character) |
@@ -250,6 +251,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/Prxyankaz/LSolns/tree/master/0409-longest-palindrome) |
+| [1911-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Prxyankaz/LSolns/tree/master/1911-minimum-elements-to-add-to-form-a-given-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Tree
 |  |
