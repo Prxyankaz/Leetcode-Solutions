@@ -141,6 +141,7 @@
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
 | [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -269,6 +270,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -308,6 +310,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -332,6 +335,7 @@
 | [0820-find-eventual-safe-states](https://github.com/Prxyankaz/LSolns/tree/master/0820-find-eventual-safe-states) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 | [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 ## Graph
 |  |
@@ -418,6 +422,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0098-validate-binary-search-tree) |
 | [0783-search-in-a-binary-search-tree](https://github.com/Prxyankaz/LSolns/tree/master/0783-search-in-a-binary-search-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 ## Shortest Path
 |  |
 | ------- |
