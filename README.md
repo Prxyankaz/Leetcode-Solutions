@@ -240,6 +240,7 @@
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 ## Sliding Window
 |  |
@@ -408,6 +409,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
+| [0232-implement-queue-using-stacks](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
 ## Bucket Sort
 |  |
@@ -431,4 +433,8 @@
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
