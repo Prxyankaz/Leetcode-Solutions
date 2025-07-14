@@ -100,6 +100,7 @@
 | [0006-zigzag-conversion](https://github.com/Prxyankaz/LSolns/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/Prxyankaz/LSolns/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
+| [0038-count-and-say](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
