@@ -55,6 +55,7 @@
 | [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
 | [1911-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Prxyankaz/LSolns/tree/master/1911-minimum-elements-to-add-to-form-a-given-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2480-find-subarrays-with-equal-sum](https://github.com/Prxyankaz/LSolns/tree/master/2480-find-subarrays-with-equal-sum) |
 | [3194-find-words-containing-character](https://github.com/Prxyankaz/LSolns/tree/master/3194-find-words-containing-character) |
 ## Backtracking
@@ -170,6 +171,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/Prxyankaz/LSolns/tree/master/0443-string-compression) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -438,4 +440,8 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## Simulation
+|  |
+| ------- |
+| [2271-rearrange-array-elements-by-sign](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
