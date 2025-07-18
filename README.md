@@ -46,6 +46,7 @@
 | [0724-find-pivot-index](https://github.com/Prxyankaz/LSolns/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
+| [0890-lemonade-change](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0890-lemonade-change) |
 | [0907-koko-eating-bananas](https://github.com/Prxyankaz/LSolns/tree/master/0907-koko-eating-bananas) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1016-subarray-sums-divisible-by-k](https://github.com/Prxyankaz/LSolns/tree/master/1016-subarray-sums-divisible-by-k) |
@@ -259,6 +260,7 @@
 | [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/Prxyankaz/LSolns/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0890-lemonade-change](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0890-lemonade-change) |
 | [1911-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Prxyankaz/LSolns/tree/master/1911-minimum-elements-to-add-to-form-a-given-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Prxyankaz/LSolns/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Tree
