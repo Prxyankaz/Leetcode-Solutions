@@ -39,6 +39,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0525-contiguous-array](https://github.com/Prxyankaz/LSolns/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prxyankaz/LSolns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
@@ -126,6 +127,7 @@
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Prxyankaz/LSolns/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/Prxyankaz/LSolns/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 ## Divide and Conquer
 |  |
@@ -173,6 +175,7 @@
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/Prxyankaz/LSolns/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Binary Search
@@ -259,6 +262,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Prxyankaz/LSolns/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/Prxyankaz/LSolns/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0890-lemonade-change](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0890-lemonade-change) |
 | [1911-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Prxyankaz/LSolns/tree/master/1911-minimum-elements-to-add-to-form-a-given-sum) |
