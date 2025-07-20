@@ -107,6 +107,7 @@
 | [0038-count-and-say](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Prxyankaz/LSolns/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Prxyankaz/LSolns/tree/master/0079-word-search) |
+| [0224-basic-calculator](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Prxyankaz/LSolns/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Prxyankaz/LSolns/tree/master/0257-binary-tree-paths) |
 | [0409-longest-palindrome](https://github.com/Prxyankaz/LSolns/tree/master/0409-longest-palindrome) |
@@ -217,6 +218,7 @@
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/Prxyankaz/LSolns/tree/master/0202-happy-number) |
+| [0224-basic-calculator](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Prxyankaz/LSolns/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
@@ -235,6 +237,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/Prxyankaz/LSolns/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Prxyankaz/LSolns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Prxyankaz/LSolns/tree/master/0060-permutation-sequence) |
+| [0224-basic-calculator](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/Prxyankaz/LSolns/tree/master/0231-power-of-two) |
 | [1013-fibonacci-number](https://github.com/Prxyankaz/LSolns/tree/master/1013-fibonacci-number) |
 ## Prefix Sum
@@ -422,6 +425,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/0020-valid-parentheses) |
+| [0224-basic-calculator](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0678-valid-parenthesis-string](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1078-remove-outermost-parentheses](https://github.com/Prxyankaz/LSolns/tree/master/1078-remove-outermost-parentheses) |
