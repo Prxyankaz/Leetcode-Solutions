@@ -38,6 +38,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Prxyankaz/LSolns/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Prxyankaz/LSolns/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Prxyankaz/LSolns/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/Prxyankaz/LSolns/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0455-assign-cookies) |
@@ -146,6 +147,7 @@
 | [0062-unique-paths](https://github.com/Prxyankaz/LSolns/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/Prxyankaz/LSolns/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/Prxyankaz/LSolns/tree/master/0118-pascals-triangle) |
+| [0300-longest-increasing-subsequence](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/Prxyankaz/LSolns/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -192,6 +194,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prxyankaz/LSolns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Prxyankaz/LSolns/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prxyankaz/LSolns/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prxyankaz/LSolns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/Prxyankaz/LSolns/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
