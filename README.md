@@ -50,6 +50,7 @@
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
 | [0792-binary-search](https://github.com/Prxyankaz/LSolns/tree/master/0792-binary-search) |
 | [0890-lemonade-change](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0890-lemonade-change) |
+| [0898-transpose-matrix](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0898-transpose-matrix) |
 | [0907-koko-eating-bananas](https://github.com/Prxyankaz/LSolns/tree/master/0907-koko-eating-bananas) |
 | [0966-binary-subarrays-with-sum](https://github.com/Prxyankaz/LSolns/tree/master/0966-binary-subarrays-with-sum) |
 | [1016-subarray-sums-divisible-by-k](https://github.com/Prxyankaz/LSolns/tree/master/1016-subarray-sums-divisible-by-k) |
@@ -163,6 +164,7 @@
 | [0200-number-of-islands](https://github.com/Prxyankaz/LSolns/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Prxyankaz/LSolns/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Prxyankaz/LSolns/tree/master/0733-flood-fill) |
+| [0898-transpose-matrix](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0898-transpose-matrix) |
 | [1036-rotting-oranges](https://github.com/Prxyankaz/LSolns/tree/master/1036-rotting-oranges) |
 | [1073-number-of-enclaves](https://github.com/Prxyankaz/LSolns/tree/master/1073-number-of-enclaves) |
 | [1753-path-with-minimum-effort](https://github.com/Prxyankaz/LSolns/tree/master/1753-path-with-minimum-effort) |
@@ -461,5 +463,6 @@
 ## Simulation
 |  |
 | ------- |
+| [0898-transpose-matrix](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/0898-transpose-matrix) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Prxyankaz/Leetcode-Solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
